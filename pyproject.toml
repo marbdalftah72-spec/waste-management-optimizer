@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "waste-management-optimizer"
+version = "1.0.0"
+description = "Waste collection routing, scheduling, forecasting and analytics platform (stdlib only)"
+authors = [{ name = "Ammar (AI Engineer)" }]
+classifiers = ["License :: OSI Approved :: MIT License"]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+waste-optimizer = "waste_optimizer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
