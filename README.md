@@ -81,3 +81,12 @@ examples/              runnable demo script
 ## License
 
 MIT License.
+
+
+## 📸 Project Snapshot
+
+![Waste Management Optimizer project cover](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=160&section=header&text=Waste%20Management%20Optimizer&fontSize=38&fontColor=ffffff&animation=fadeIn)
+
+![Waste Management Optimizer repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=waste-management-optimizer&theme=tokyonight&hide_border=true)
+
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
