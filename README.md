@@ -43,7 +43,7 @@ No third-party dependencies. Python 3.10+.
 ## Quick start
 
 ```bash
-cd project59-waste-management-optimizer
+cd waste-management-optimizer
 PYTHONPATH=src python3 -m waste_optimizer demo
 PYTHONPATH=src python3 -m waste_optimizer optimize --bins 24 --vehicles 4
 PYTHONPATH=src python3 -m waste_optimizer forecast --days 14
